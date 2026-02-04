@@ -29,6 +29,7 @@ body {
 }
 .menu-item:hover .menu-link {
 	color: rgba(7, 7, 7, 1);
+	font-weight: 600;
 }
 .hero-title {
 	color: rgba(7, 7, 7, 1);
@@ -142,14 +143,18 @@ body {
 	margin: 0 auto 30px;
 	display: block;
 }
-
+.contacts-btn:hover{
+   background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+}
 .contacts-social {
 	max-width: 310px;
 	margin: 0 auto 60px;
 	display: flex;
 	justify-content: space-between;
 }
-
+.contacts-item:hover .contacts-link{
+   opacity: 0.5;
+}
 .contacts-text > p {
 	max-width: 200px;
 	margin: 0 auto;
